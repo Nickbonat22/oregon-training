@@ -1,13 +1,21 @@
 'use strict';
 
-function fridayRunSteps(prescription) {
-  const threshold = prescription.match(/^(\d+) × (\d+) min at (threshold|70\.3 run) effort$/);
+function fridayRunSteps(prescription, pace) {
+  if (prescription === '6 × 45 sec fast') {
+    return [
+      ['Warm-up', '15 min easy, then 4 × 15 sec relaxed strides with 45 sec easy after each.'],
+      ['Work', '6 × 45 sec fast on flat ground. ' + pace],
+      ['Recovery', '75 sec easy jog between reps.'],
+      ['Cooldown', '10 min easy. About 40 min total.']
+    ];
+  }
+  const threshold = prescription.match(/^(\d+) × (\d+) min at (threshold|goal race) effort$/);
   if (threshold) {
     const [, count, minutes, effort] = threshold;
     const total = 25 + Number(count) * Number(minutes) + (Number(count) - 1) * 3;
     return [
       ['Warm-up', '15 min easy, starting gently.'],
-      ['Work', `${count} × ${minutes} min at ${effort} effort. ${effort === 'threshold' ? 'Aim for controlled, repeatable effort around 7/10.' : 'Settle into the effort you can sustain off the bike.'}`],
+      ['Work', `${count} × ${minutes} min at ${effort} effort. ${pace || 'Keep the effort controlled and repeatable.'}`],
       ['Recovery', '3 min easy jog between reps.'],
       ['Cooldown', `10 min easy. ${total} min total.`]
     ];
@@ -34,21 +42,22 @@ function workoutDetails(plan, bike, fridayRun) {
   const longRun = plan['Long run minutes'];
   const longBike = plan['Long bike minutes'];
   const earlySwim = week <= 4 || week === 33;
-  const friday = [
+  const swim = [
     ['Swim warm-up', '200 yd relaxed.'],
     ['Swim main set', earlySwim ? '6 × 100 yd easy with 15–25 sec rest. Stop the set if form deteriorates.' : '3 × 400 yd controlled with 30 sec rest. Shorten the repeats if needed to stay relaxed.'],
     ['Swim cooldown', '100 yd relaxed. Add easy lengths if time and form allow.']
   ];
-  if (fridayRun) {
-    friday.push(...fridayRunSteps(fridayRun).map(([label, instruction]) => ['Run · ' + label, instruction]));
-  }
+  const friday = fridayRun
+    ? fridayRunSteps(fridayRun, plan['Friday pace guidance'])
+    : [['Recovery', 'No scheduled run. Keep Friday easy.']];
   return [
     [['Recovery', 'Take the day off or do light mobility.']],
     bike['Full workout'].split(' | ').map(step => ['Zwift step', step]),
     [
       ['Warm-up', 'Start with 5–10 min easy.'],
       ['Main run', plan['Wednesday lunch run'] + '. Run by conversational effort on the hills and ignore pace on climbs.'],
-      ['Finish', 'Jog the last 5 min easy. If spin was hard, keep this run short and easy.']
+      ['Finish', 'Jog the last 5 min easy. If spin was hard, keep this run short and easy.'],
+      ...swim
     ],
     [
       ['Start', '8–10 min easy spin.'],
@@ -59,7 +68,7 @@ function workoutDetails(plan, bike, fridayRun) {
     [
       ['Warm-up', longBike ? 'First 15 min easy and gradually settle into the ride.' : 'Start gently.'],
       ['Main ride', plan['Saturday bike focus'] + '. Keep remaining bike time aerobic. For repeated aero blocks, ride easy for 5–10 min between them.'],
-      ['Finish', longBike ? 'Last 5–10 min easy within the listed bike duration. Any prescribed brick is additional. Start the brick gently and build to the prescribed effort.' : 'Finish feeling fresh.']
+      ['Finish', longBike ? 'Last 5–10 min easy within the listed bike duration. Any prescribed brick is additional. Start the brick gently. On the key June rehearsals, progress toward 7:20/mi only if the bike felt controlled and you can hold good form.' : 'Finish feeling fresh.']
     ],
     longRun ? [
       ['Warm-up', 'First 10 min easy.'],

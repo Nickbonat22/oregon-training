@@ -46,9 +46,9 @@ function showSchedule(plan, bike) {
   const dayList = [
     ['Mon','Rest or mobility',''],
     ['Tue','Key bike · ' + bike['Total minutes'] + ' min',plan['Tuesday bike main set']],
-    ['Wed','Lunch run club',plan['Wednesday lunch run'] + '. Count any spin you teach toward your weekly load.'],
+    ['Wed','Lunch run club + swim',plan['Wednesday lunch run'] + ' · ' + plan['Weekly swim']],
     ['Thu','Aerobic ride',week <= 4 ? '30 min easy or rest' : week === 33 ? 'Short easy spin or rest' : '45–75 min easy or rest if Wednesday was hard'],
-    ['Fri',hasFridayRun ? 'Swim + run' : 'Swim',plan['Weekly swim'],hasFridayRun ? fridayRun : ''],
+    ['Fri',hasFridayRun ? 'Run workout' : 'Rest or mobility',hasFridayRun ? '' : 'No scheduled run',hasFridayRun ? fridayRun : ''],
     ['Sat',plan['Long bike minutes'] ? 'Long bike · ' + plan['Long bike minutes'] + ' min' : 'Bike shakeout',plan['Saturday bike focus']],
     ['Sun',plan['Long run minutes'] ? 'Easy long run · ' + plan['Long run minutes'] + ' min' : 'IRONMAN 70.3 Oregon',week === 33 ? 'Race day in Salem' : 'Shorten after a demanding Saturday brick.']
   ];
