@@ -46,9 +46,25 @@ function fridayRunSteps(prescription, pace) {
   return steps;
 }
 
+function sundayRunSteps(plan) {
+  if (plan['Sunday run steps']) {
+    const blocks = plan['Sunday run steps'].split(' | ').map((block, i) => [`Block ${i + 1}`, block]);
+    return [...blocks, ['Pacing', easyRun], ['Progression', plan['Sunday run guidance']]];
+  }
+  const minutes = plan['Long run minutes'];
+  if (!minutes) {
+    return [['Race', 'Start the swim relaxed. Settle into your rehearsed aero effort and fueling on the bike, then start the run controlled before building effort.']];
+  }
+  return [
+    ['Warm-up', 'First 10 min easy.'],
+    ['Main run', `Keep the middle of the ${minutes}-minute run conversational. ${easyRun}`],
+    ['Cooldown', 'Last 5 min easy, included in the listed time.'],
+    ['Adjustment', plan['Sunday run guidance'] || 'Shorten after a demanding Saturday brick.']
+  ];
+}
+
 function workoutDetails(plan, bike, fridayRun) {
   const week = Number(plan.Week);
-  const longRun = plan['Long run minutes'];
   const longBike = plan['Long bike minutes'];
   const earlySwim = week <= 4 || week === 33;
   const swim = [
@@ -83,12 +99,6 @@ function workoutDetails(plan, bike, fridayRun) {
       ...(week === 29 ? [['Brick run', '20 min total: 5 min easy, 10 min toward 7:20/mi if controlled, then 5 min easy. ' + easyRun]] : []),
       ...(week === 30 ? [['Brick run', '25–35 min total: 5 min easy, 15–25 min toward 7:20/mi if controlled, then 5 min easy. ' + easyRun]] : []),
     ],
-    longRun ? [
-      ['Warm-up', 'First 10 min easy.'],
-      ['Main run', `Keep the middle of the ${longRun}-minute run conversational. ${easyRun} Shorten after a demanding Saturday brick.`],
-      ['Cooldown', 'Last 5 min easy, included in the listed time.']
-    ] : [
-      ['Race', 'Start the swim relaxed. Settle into your rehearsed aero effort and fueling on the bike, then start the run controlled before building effort.']
-    ]
+    sundayRunSteps(plan)
   ];
 }

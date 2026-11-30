@@ -47,7 +47,7 @@ function distanceEstimate(day, plan) {
       `${(rideMinutes * speed / 60).toFixed(1)} mi at ${speed} mph`
     ).join(' · ');
   }
-  if (day === 'Sun' && runMinutes > 0) {
+  if (day === 'Sun' && runMinutes > 0 && !plan['Sunday route miles']) {
     return [['8:45', 525], ['9:15', 555], ['9:45', 585]].map(([pace, seconds]) =>
       `${(runMinutes * 60 / seconds).toFixed(1)} mi at ${pace}/mi`
     ).join(' · ');
@@ -59,6 +59,7 @@ function showSchedule(plan, bike) {
   const week = Number(plan.Week);
   const fridayRun = plan['Friday run main set'];
   const hasFridayRun = fridayRun && fridayRun !== 'No Friday run';
+  const sundayMiles = plan['Sunday route miles'];
   const dayList = [
     ['Mon','Rest or mobility',''],
     ['Tue','Key bike · ' + bike['Total minutes'] + ' min',plan['Tuesday bike main set']],
@@ -66,7 +67,7 @@ function showSchedule(plan, bike) {
     ['Thu','Aerobic ride',week <= 4 ? '30 min easy or rest' : week === 33 ? 'Short easy spin or rest' : '45–75 min easy or rest if Wednesday was hard'],
     ['Fri',hasFridayRun ? 'Run workout' : 'Rest or mobility',hasFridayRun ? '' : 'No scheduled run',hasFridayRun ? fridayRun : ''],
     ['Sat',plan['Long bike minutes'] ? 'Long bike · ' + plan['Long bike minutes'] + ' min' : 'Bike shakeout',plan['Saturday bike focus']],
-    ['Sun',plan['Long run minutes'] ? 'Easy long run · ' + plan['Long run minutes'] + ' min' : 'IRONMAN 70.3 Oregon',week === 33 ? 'Race day in Salem' : 'Shorten after a demanding Saturday brick.']
+    ['Sun',sundayMiles ? 'Long run with race pace · ' + sundayMiles + ' mi' : plan['Long run minutes'] ? 'Easy long run · ' + plan['Long run minutes'] + ' min' : 'IRONMAN 70.3 Oregon',week === 33 ? 'Race day in Salem' : sundayMiles ? 'Goal blocks at 7:20/mi · about ' + plan['Long run minutes'] + ' min total' : plan['Sunday run guidance'] || 'Shorten after a demanding Saturday brick.']
   ];
   const stepsByDay = workoutDetails(plan, bike, hasFridayRun ? fridayRun : '');
   const done = completed[plan.Week] ??= {};
@@ -161,7 +162,7 @@ function render() {
   set('week-dates',range);
   set('volume',plan['Min hours'] + '–' + plan['Max hours'] + ' h');
   set('long-bike',plan['Long bike minutes'] ? plan['Long bike minutes'] + ' min' : 'Shakeout');
-  set('long-run',plan['Long run minutes'] ? plan['Long run minutes'] + ' min' : 'Race day');
+  set('long-run',plan['Sunday route miles'] ? plan['Sunday route miles'] + ' mi' : plan['Long run minutes'] ? plan['Long run minutes'] + ' min' : 'Race day');
   set('focus',plan.Focus);
   get('week-select').value = selected;
   get('previous').disabled = selected === 0;

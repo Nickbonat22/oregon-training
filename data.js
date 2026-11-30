@@ -18,7 +18,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "30",
       "Tuesday bike Zwift file": "Oregon_703_W01_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "1",
@@ -48,7 +51,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "40",
       "Tuesday bike Zwift file": "Oregon_703_W02_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "2",
@@ -78,7 +84,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "45",
       "Tuesday bike Zwift file": "Oregon_703_W03_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "3",
@@ -108,7 +117,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "35",
       "Tuesday bike Zwift file": "Oregon_703_W04_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "4",
@@ -138,7 +150,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "60",
       "Tuesday bike Zwift file": "Oregon_703_W05_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "5",
@@ -168,7 +183,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "57",
       "Tuesday bike Zwift file": "Oregon_703_W06_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "6",
@@ -198,7 +216,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "63",
       "Tuesday bike Zwift file": "Oregon_703_W07_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "7",
@@ -228,7 +249,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "40",
       "Tuesday bike Zwift file": "Oregon_703_W08_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "8",
@@ -258,7 +282,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "69",
       "Tuesday bike Zwift file": "Oregon_703_W09_Tuesday.zwo",
       "Friday pace guidance": "Use current-fitness threshold pace from your most recent test. Hold controlled, repeatable effort.",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "9",
@@ -288,7 +315,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "66",
       "Tuesday bike Zwift file": "Oregon_703_W10_Tuesday.zwo",
       "Friday pace guidance": "Use current-fitness threshold pace from your most recent test. Hold controlled, repeatable effort.",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "10",
@@ -318,7 +348,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "70",
       "Tuesday bike Zwift file": "Oregon_703_W11_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "11",
@@ -348,7 +381,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "40",
       "Tuesday bike Zwift file": "Oregon_703_W12_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "12",
@@ -378,7 +414,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "60",
       "Tuesday bike Zwift file": "Oregon_703_W13_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "13",
@@ -408,7 +447,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "57",
       "Tuesday bike Zwift file": "Oregon_703_W14_Tuesday.zwo",
       "Friday pace guidance": "Use current-fitness threshold pace from the baseline.",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "14",
@@ -438,7 +480,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "63",
       "Tuesday bike Zwift file": "Oregon_703_W15_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "15",
@@ -468,7 +513,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "40",
       "Tuesday bike Zwift file": "Oregon_703_W16_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "16",
@@ -488,17 +536,20 @@ window.trainingWeeks = [
       "Min hours": "8.5",
       "Max hours": "9.5",
       "Long bike minutes": "165",
-      "Long run minutes": "75",
+      "Long run minutes": "61",
       "Wednesday lunch run": "4–5 mi easy hills",
-      "Focus": "Progress bike work and build three-run consistency with one weekly swim.",
+      "Focus": "Sunday is the key weekend session. Keep Friday easy and Saturday aerobic.",
       "Tuesday bike main set": "3 × 12 min at 95–100% FTP",
-      "Friday run main set": "2 × 10 min at goal race pace",
+      "Friday run main set": "20–25 min easy before Sunday pace work",
       "Weekly swim": "One 30–45 min technique/endurance swim",
-      "Saturday bike focus": "Easy aerobic endurance in aero. Keep power and effort steady.",
+      "Saturday bike focus": "Easy aerobic endurance in aero, with no race-effort blocks or brick.",
       "Tuesday bike total minutes": "69",
       "Tuesday bike Zwift file": "Oregon_703_W17_Tuesday.zwo",
-      "Friday pace guidance": "7:20/mi if it stays controlled. Otherwise use current sustainable half-marathon effort.",
-      "Swim day": "Wednesday"
+      "Friday pace guidance": "",
+      "Swim day": "Wednesday",
+      "Sunday route miles": "7",
+      "Sunday run steps": "2 mi easy | 1 mi at 7:20/mi | ½ mi easy | 1 mi at 7:20/mi | 2½ mi easy",
+      "Sunday run guidance": "Use current sustainable half-marathon effort if 7:20/mi feels forced."
     },
     "bike": {
       "Week": "17",
@@ -528,7 +579,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "50",
       "Tuesday bike Zwift file": "Oregon_703_W18_Tuesday.zwo",
       "Friday pace guidance": "Start around 6:50/mi only if relaxed and repeatable. Otherwise slow down.",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "18",
@@ -558,7 +612,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "57",
       "Tuesday bike Zwift file": "Oregon_703_W19_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "19",
@@ -588,7 +645,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "40",
       "Tuesday bike Zwift file": "Oregon_703_W20_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "20",
@@ -608,17 +668,20 @@ window.trainingWeeks = [
       "Min hours": "9",
       "Max hours": "10",
       "Long bike minutes": "165",
-      "Long run minutes": "75",
+      "Long run minutes": "85",
       "Wednesday lunch run": "4–5 mi easy hills",
-      "Focus": "Practice sustained aero power and fueling. Alternate quality-run and brick emphasis.",
+      "Focus": "Sunday is the key weekend session. Keep Friday easy and Saturday aerobic.",
       "Tuesday bike main set": "Bike retest",
-      "Friday run main set": "25 min easy + 4 × 15 sec strides",
+      "Friday run main set": "20–25 min easy before Sunday pace work",
       "Weekly swim": "One 30–45 min technique/endurance swim",
-      "Saturday bike focus": "Easy endurance",
+      "Saturday bike focus": "Easy aerobic endurance in aero, with no race-effort blocks or brick.",
       "Tuesday bike total minutes": "60",
       "Tuesday bike Zwift file": "Oregon_703_W21_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "10",
+      "Sunday run steps": "3 mi easy | 2 mi at 7:20/mi | 1 mi easy | 2 mi at 7:20/mi | 2 mi easy",
+      "Sunday run guidance": "Progress to the 10-mile loop only if Week 17 felt controlled and you recovered well. Otherwise repeat the 7-mile session."
     },
     "bike": {
       "Week": "21",
@@ -648,7 +711,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "63",
       "Tuesday bike Zwift file": "Oregon_703_W22_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "22",
@@ -678,7 +744,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "50",
       "Tuesday bike Zwift file": "Oregon_703_W23_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "23",
@@ -708,7 +777,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "40",
       "Tuesday bike Zwift file": "Oregon_703_W24_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "24",
@@ -730,15 +802,18 @@ window.trainingWeeks = [
       "Long bike minutes": "180",
       "Long run minutes": "85",
       "Wednesday lunch run": "4–5 mi easy hills",
-      "Focus": "Practice sustained aero power and fueling. Alternate quality-run and brick emphasis.",
+      "Focus": "Sunday is the key weekend session. Keep Friday easy and Saturday aerobic.",
       "Tuesday bike main set": "2 × 18 min at 90–95% FTP",
-      "Friday run main set": "3 × 10 min at goal race pace",
+      "Friday run main set": "20–25 min easy before Sunday pace work",
       "Weekly swim": "One 30–45 min technique/endurance swim",
-      "Saturday bike focus": "Easy aerobic endurance in aero. Keep power and effort steady.",
+      "Saturday bike focus": "Easy aerobic endurance in aero, with no race-effort blocks or brick.",
       "Tuesday bike total minutes": "66",
       "Tuesday bike Zwift file": "Oregon_703_W25_Tuesday.zwo",
-      "Friday pace guidance": "7:20/mi if the earlier goal-pace set is controlled. Otherwise repeat 2 × 10 min or use current effort.",
-      "Swim day": "Wednesday"
+      "Friday pace guidance": "",
+      "Swim day": "Wednesday",
+      "Sunday route miles": "10",
+      "Sunday run steps": "3 mi easy | 2 mi at 7:20/mi | 1 mi easy | 2 mi at 7:20/mi | 2 mi easy",
+      "Sunday run guidance": "Repeat the 10-mile session and compare how controlled the pace feels. Use 7 miles if you are still building consistency."
     },
     "bike": {
       "Week": "25",
@@ -768,7 +843,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "63",
       "Tuesday bike Zwift file": "Oregon_703_W26_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "26",
@@ -788,17 +866,20 @@ window.trainingWeeks = [
       "Min hours": "10.5",
       "Max hours": "12",
       "Long bike minutes": "195",
-      "Long run minutes": "90",
+      "Long run minutes": "113",
       "Wednesday lunch run": "4–5 mi easy hills",
-      "Focus": "Practice sustained aero power and fueling. Alternate quality-run and brick emphasis.",
+      "Focus": "Sunday is the key weekend session. Keep Friday easy and Saturday aerobic.",
       "Tuesday bike main set": "2 × 20 min at 90–95% FTP",
-      "Friday run main set": "20–25 min easy before race-effort ride",
+      "Friday run main set": "20–25 min easy before Sunday pace work",
       "Weekly swim": "One 30–45 min technique/endurance swim",
-      "Saturday bike focus": "60–75 min total at proposed race effort",
+      "Saturday bike focus": "Easy aerobic endurance in aero, with no race-effort blocks or brick.",
       "Tuesday bike total minutes": "70",
       "Tuesday bike Zwift file": "Oregon_703_W27_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "13",
+      "Sunday run steps": "4 mi easy | 2 mi at 7:20/mi | 1 mi easy | 2 mi at 7:20/mi | 4 mi easy",
+      "Sunday run guidance": "Use the 13-mile route only if the two 10-mile sessions and recent long runs were well tolerated. Default to the 10-mile version if needed. Cap the run at about 1:55."
     },
     "bike": {
       "Week": "27",
@@ -828,7 +909,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "40",
       "Tuesday bike Zwift file": "Oregon_703_W28_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "28",
@@ -848,7 +932,7 @@ window.trainingWeeks = [
       "Min hours": "10",
       "Max hours": "11.5",
       "Long bike minutes": "180",
-      "Long run minutes": "85",
+      "Long run minutes": "55",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Bike includes 2 × 25 min at proposed race effort, then a 20 min controlled brick.",
       "Tuesday bike main set": "2 × 12 min at 88–92% FTP",
@@ -858,7 +942,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "54",
       "Tuesday bike Zwift file": "Oregon_703_W29_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": "Easy recovery after Saturday’s race brick. Shorten or skip if still fatigued."
     },
     "bike": {
       "Week": "29",
@@ -878,7 +965,7 @@ window.trainingWeeks = [
       "Min hours": "10.5",
       "Max hours": "12",
       "Long bike minutes": "175",
-      "Long run minutes": "75",
+      "Long run minutes": "45",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Bike includes 3 × 30 min at validated race effort, then 25–35 min controlled running.",
       "Tuesday bike main set": "45–55 min easy before rehearsal",
@@ -888,7 +975,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "50",
       "Tuesday bike Zwift file": "Oregon_703_W30_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": "Easy recovery after Saturday’s race brick. Shorten or skip if still fatigued."
     },
     "bike": {
       "Week": "30",
@@ -918,7 +1008,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "54",
       "Tuesday bike Zwift file": "Oregon_703_W31_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "31",
@@ -948,7 +1041,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "41",
       "Tuesday bike Zwift file": "Oregon_703_W32_Tuesday.zwo",
       "Friday pace guidance": "7:20/mi if already validated. Keep it relaxed.",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "32",
@@ -978,7 +1074,10 @@ window.trainingWeeks = [
       "Tuesday bike total minutes": "35",
       "Tuesday bike Zwift file": "Oregon_703_W33_Tuesday.zwo",
       "Friday pace guidance": "",
-      "Swim day": "Wednesday"
+      "Swim day": "Wednesday",
+      "Sunday route miles": "",
+      "Sunday run steps": "",
+      "Sunday run guidance": ""
     },
     "bike": {
       "Week": "33",
