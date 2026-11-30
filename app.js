@@ -39,6 +39,22 @@ weeks.forEach(({plan}, i) => {
   get('week-select').append(option);
 });
 
+function distanceEstimate(day, plan) {
+  const rideMinutes = Number(plan['Long bike minutes']);
+  const runMinutes = Number(plan['Long run minutes']);
+  if (day === 'Sat' && rideMinutes > 0) {
+    return [16, 18, 20, 21].map(speed =>
+      `${(rideMinutes * speed / 60).toFixed(1)} mi at ${speed} mph`
+    ).join(' · ');
+  }
+  if (day === 'Sun' && runMinutes > 0) {
+    return [['8:45', 525], ['9:15', 555], ['9:45', 585]].map(([pace, seconds]) =>
+      `${(runMinutes * 60 / seconds).toFixed(1)} mi at ${pace}/mi`
+    ).join(' · ');
+  }
+  return '';
+}
+
 function showSchedule(plan, bike) {
   const week = Number(plan.Week);
   const fridayRun = plan['Friday run main set'];
@@ -66,6 +82,8 @@ function showSchedule(plan, bike) {
     const description = element('details','');
     const summary = element('summary','');
     summary.append(element('strong',title));
+    const mileage = distanceEstimate(day,plan);
+    if (mileage) summary.append(element('span','Est. ' + mileage));
     if (detail) summary.append(element('span',detail));
     if (run) {
       const runLabel = element('span','Run: ' + run);
