@@ -68,9 +68,9 @@ function workoutDetails(plan, bike, fridayRun) {
     [
       ['Warm-up', longBike ? 'First 15 min easy and gradually settle into the ride.' : 'Start gently.'],
       ['Main ride', plan['Saturday bike focus'] + '. Keep remaining bike time aerobic. For repeated aero blocks, ride easy for 5–10 min between them.'],
+      ['Finish', longBike ? 'Last 5–10 min easy within the listed bike duration. Any prescribed brick is additional. Start the brick gently.' : 'Finish feeling fresh.'],
       ...(week === 29 ? [['Brick run', '20 min total: 5 min easy, 10 min toward 7:20/mi if controlled, then 5 min easy.']] : []),
       ...(week === 30 ? [['Brick run', '25–35 min total: 5 min easy, 15–25 min toward 7:20/mi if controlled, then 5 min easy.']] : []),
-      ['Finish', longBike ? 'Last 5–10 min easy within the listed bike duration. Any prescribed brick is additional. Start the brick gently. On the key June rehearsals, progress toward 7:20/mi only if the bike felt controlled and you can hold good form.' : 'Finish feeling fresh.']
     ],
     longRun ? [
       ['Warm-up', 'First 10 min easy.'],
