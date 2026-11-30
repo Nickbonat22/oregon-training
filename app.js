@@ -52,6 +52,7 @@ function showSchedule(plan, bike) {
     ['Sat',plan['Long bike minutes'] ? 'Long bike · ' + plan['Long bike minutes'] + ' min' : 'Bike shakeout',plan['Saturday bike focus']],
     ['Sun',plan['Long run minutes'] ? 'Easy long run · ' + plan['Long run minutes'] + ' min' : 'IRONMAN 70.3 Oregon',week === 33 ? 'Race day in Salem' : 'Shorten after a demanding Saturday brick.']
   ];
+  const stepsByDay = workoutDetails(plan, bike, hasFridayRun ? fridayRun : '');
   const done = completed[plan.Week] ??= {};
   const updateProgress = () => set('progress', Object.values(done).filter(Boolean).length + ' / 7 days logged');
   get('days').replaceChildren(...dayList.map(([day,title,detail,run], i) => {
@@ -62,10 +63,29 @@ function showSchedule(plan, bike) {
     row.classList.toggle('done',Boolean(done[day]));
     const time = element('time',day);
     time.title = formatDate.format(dayDate);
-    const description = element('div','');
-    description.append(element('strong',title));
-    if (detail) description.append(element('p',detail));
-    if (run) description.append(element('p','Run: ' + run));
+    const description = element('details','');
+    const summary = element('summary','');
+    summary.append(element('strong',title));
+    if (detail) summary.append(element('span',detail));
+    if (run) {
+      const runLabel = element('span','Run: ' + run);
+      runLabel.className = 'run-label';
+      summary.append(runLabel);
+    }
+    const steps = element('ol','');
+    steps.className = 'day-steps';
+    for (const [label,instruction] of stepsByDay[i]) {
+      const step = element('li','');
+      step.append(element('strong',label),element('p',instruction));
+      steps.append(step);
+    }
+    description.append(summary,steps);
+    if (day === 'Tue') {
+      const download = element('a','Download Zwift workout ↓');
+      download.href = 'workouts/' + bike['Zwift file'];
+      download.download = '';
+      description.append(download);
+    }
     const check = document.createElement('input');
     check.type = 'checkbox';
     check.checked = Boolean(done[day]);
