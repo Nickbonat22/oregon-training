@@ -5,10 +5,10 @@ window.trainingWeeks = [
       "Monday": "2026-11-30",
       "Sunday": "2026-12-06",
       "Phase": "Re-entry",
-      "Min hours": "4.5",
-      "Max hours": "5",
+      "Min hours": "5",
+      "Max hours": "5.5",
       "Long bike minutes": "90",
-      "Long run minutes": "40",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Build back easy bike/run consistency with one weekly swim.",
       "Tuesday bike main set": "30 min easy",
@@ -19,9 +19,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W01_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "1",
@@ -38,10 +38,10 @@ window.trainingWeeks = [
       "Monday": "2026-12-07",
       "Sunday": "2026-12-13",
       "Phase": "Re-entry",
-      "Min hours": "5.5",
-      "Max hours": "6",
+      "Min hours": "6",
+      "Max hours": "6.5",
       "Long bike minutes": "100",
-      "Long run minutes": "45",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Build back easy bike/run consistency with one weekly swim.",
       "Tuesday bike main set": "40 min easy",
@@ -52,9 +52,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W02_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "2",
@@ -74,7 +74,7 @@ window.trainingWeeks = [
       "Min hours": "6",
       "Max hours": "6.5",
       "Long bike minutes": "110",
-      "Long run minutes": "50",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Build back easy bike/run consistency with one weekly swim.",
       "Tuesday bike main set": "45 min easy with 4 × 30 sec fast cadence",
@@ -85,9 +85,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W03_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "3",
@@ -104,10 +104,10 @@ window.trainingWeeks = [
       "Monday": "2026-12-21",
       "Sunday": "2026-12-27",
       "Phase": "Recovery",
-      "Min hours": "4.5",
-      "Max hours": "5.5",
+      "Min hours": "5",
+      "Max hours": "6",
       "Long bike minutes": "85",
-      "Long run minutes": "40",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Easy aerobic work and technique. Skip the brick and hard spin.",
       "Tuesday bike main set": "35 min easy",
@@ -118,9 +118,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W04_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "4",
@@ -140,7 +140,7 @@ window.trainingWeeks = [
       "Min hours": "6",
       "Max hours": "7",
       "Long bike minutes": "115",
-      "Long run minutes": "50",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Progress bike work and build three-run consistency with one weekly swim.",
       "Tuesday bike main set": "Baseline bike test",
@@ -151,9 +151,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W05_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "5",
@@ -173,7 +173,7 @@ window.trainingWeeks = [
       "Min hours": "6.5",
       "Max hours": "7.5",
       "Long bike minutes": "125",
-      "Long run minutes": "55",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Progress bike work and build three-run consistency with one weekly swim.",
       "Tuesday bike main set": "3 × 8 min at 88–92% FTP",
@@ -184,9 +184,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W06_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "6",
@@ -206,7 +206,7 @@ window.trainingWeeks = [
       "Min hours": "7",
       "Max hours": "8",
       "Long bike minutes": "135",
-      "Long run minutes": "60",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Progress bike work and build three-run consistency with one weekly swim.",
       "Tuesday bike main set": "3 × 10 min at 88–92% FTP",
@@ -217,9 +217,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W07_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "7",
@@ -236,10 +236,10 @@ window.trainingWeeks = [
       "Monday": "2027-01-18",
       "Sunday": "2027-01-24",
       "Phase": "Recovery",
-      "Min hours": "5.5",
-      "Max hours": "6.5",
+      "Min hours": "6",
+      "Max hours": "7",
       "Long bike minutes": "100",
-      "Long run minutes": "45",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Easy aerobic work and technique. Skip the brick and hard spin.",
       "Tuesday bike main set": "40 min easy",
@@ -250,9 +250,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W08_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "8",
@@ -272,7 +272,7 @@ window.trainingWeeks = [
       "Min hours": "7",
       "Max hours": "8",
       "Long bike minutes": "135",
-      "Long run minutes": "60",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Progress bike work and build three-run consistency with one weekly swim.",
       "Tuesday bike main set": "3 × 12 min at 88–92% FTP",
@@ -283,9 +283,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W09_Tuesday.zwo",
       "Friday pace guidance": "Use current-fitness threshold pace from your most recent test. Hold controlled, repeatable effort.",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "9",
@@ -316,9 +316,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W10_Tuesday.zwo",
       "Friday pace guidance": "Use current-fitness threshold pace from your most recent test. Hold controlled, repeatable effort.",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "10",
@@ -371,7 +371,7 @@ window.trainingWeeks = [
       "Min hours": "6",
       "Max hours": "7",
       "Long bike minutes": "110",
-      "Long run minutes": "50",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Easy aerobic work and technique. Skip the brick and hard spin.",
       "Tuesday bike main set": "40 min easy",
@@ -382,9 +382,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W12_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "12",
@@ -503,7 +503,7 @@ window.trainingWeeks = [
       "Min hours": "6.5",
       "Max hours": "7.5",
       "Long bike minutes": "120",
-      "Long run minutes": "55",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Easy aerobic work and technique. Skip the brick and hard spin.",
       "Tuesday bike main set": "40 min easy",
@@ -514,9 +514,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W16_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "16",
@@ -635,7 +635,7 @@ window.trainingWeeks = [
       "Min hours": "7",
       "Max hours": "8",
       "Long bike minutes": "125",
-      "Long run minutes": "60",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Easy aerobic work and technique. Skip the brick and hard spin.",
       "Tuesday bike main set": "40 min easy",
@@ -646,9 +646,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W20_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "20",
@@ -767,7 +767,7 @@ window.trainingWeeks = [
       "Min hours": "7",
       "Max hours": "8.5",
       "Long bike minutes": "125",
-      "Long run minutes": "60",
+      "Long run minutes": "65",
       "Wednesday lunch run": "4–5 mi easy hills",
       "Focus": "Easy aerobic work and technique. Skip the brick and hard spin.",
       "Tuesday bike main set": "40 min easy",
@@ -778,9 +778,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W24_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "24",
@@ -910,9 +910,9 @@ window.trainingWeeks = [
       "Tuesday bike Zwift file": "Oregon_703_W28_Tuesday.zwo",
       "Friday pace guidance": "",
       "Swim day": "Wednesday",
-      "Sunday route miles": "",
+      "Sunday route miles": "7",
       "Sunday run steps": "",
-      "Sunday run guidance": ""
+      "Sunday run guidance": "Use your 7-mile loop at conversational effort. Allow about 61–68 min on flats, or longer on hills. Shorten if unusually fatigued."
     },
     "bike": {
       "Week": "28",

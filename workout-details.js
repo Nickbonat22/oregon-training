@@ -55,10 +55,12 @@ function sundayRunSteps(plan) {
   if (!minutes) {
     return [['Race', 'Start the swim relaxed. Settle into your rehearsed aero effort and fueling on the bike, then start the run controlled before building effort.']];
   }
+  const route = plan['Sunday route miles'];
+  const main = route ? `Run your ${route}-mile loop at conversational effort.` : `Keep the middle of the ${minutes}-minute run conversational.`;
   return [
     ['Warm-up', 'First 10 min easy.'],
-    ['Main run', `Keep the middle of the ${minutes}-minute run conversational. ${easyRun}`],
-    ['Cooldown', 'Last 5 min easy, included in the listed time.'],
+    ['Main run', `${main} ${easyRun}`],
+    ['Cooldown', 'Last 5 min easy, within the planned run.'],
     ['Adjustment', plan['Sunday run guidance'] || 'Shorten after a demanding Saturday brick.']
   ];
 }
