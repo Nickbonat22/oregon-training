@@ -79,3 +79,5 @@ h3{font-size:1.04rem;letter-spacing:-.02em}
 .day-steps{margin:10px 0 0;padding:9px 10px 9px 28px;background:#f1f5ee;border-radius:8px}
 .day-steps li+li{margin-top:6px}
 .day details>a{display:inline-block;margin-top:6px;font-size:.8rem;font-weight:650;color:var(--green)}
+
+.race-targets{margin-top:13px;color:#d2ddd3;font-size:.9rem}

@@ -9,13 +9,13 @@ function fridayRunSteps(prescription, pace) {
       ['Cooldown', '10 min easy. About 40 min total.']
     ];
   }
-  const threshold = prescription.match(/^(\d+) × (\d+) min at (threshold|goal race) effort$/);
+  const threshold = prescription.match(/^(\d+) × (\d+) min at (threshold effort|goal race pace)$/);
   if (threshold) {
     const [, count, minutes, effort] = threshold;
     const total = 25 + Number(count) * Number(minutes) + (Number(count) - 1) * 3;
     return [
       ['Warm-up', '15 min easy, starting gently.'],
-      ['Work', `${count} × ${minutes} min at ${effort} effort. ${pace || 'Keep the effort controlled and repeatable.'}`],
+      ['Work', `${count} × ${minutes} min at ${effort}. ${pace || 'Keep the effort controlled and repeatable.'}`],
       ['Recovery', '3 min easy jog between reps.'],
       ['Cooldown', `10 min easy. ${total} min total.`]
     ];
@@ -68,6 +68,8 @@ function workoutDetails(plan, bike, fridayRun) {
     [
       ['Warm-up', longBike ? 'First 15 min easy and gradually settle into the ride.' : 'Start gently.'],
       ['Main ride', plan['Saturday bike focus'] + '. Keep remaining bike time aerobic. For repeated aero blocks, ride easy for 5–10 min between them.'],
+      ...(week === 29 ? [['Brick run', '20 min total: 5 min easy, 10 min toward 7:20/mi if controlled, then 5 min easy.']] : []),
+      ...(week === 30 ? [['Brick run', '25–35 min total: 5 min easy, 15–25 min toward 7:20/mi if controlled, then 5 min easy.']] : []),
       ['Finish', longBike ? 'Last 5–10 min easy within the listed bike duration. Any prescribed brick is additional. Start the brick gently. On the key June rehearsals, progress toward 7:20/mi only if the bike felt controlled and you can hold good form.' : 'Finish feeling fresh.']
     ],
     longRun ? [
