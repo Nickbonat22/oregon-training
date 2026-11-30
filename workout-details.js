@@ -1,5 +1,14 @@
 'use strict';
 
+const easyRun = '8:45–9:45/mi on flat ground at RPE 2–4/10. Slow down on hills or when you cannot speak in full sentences.';
+const easyBike = '55–70% FTP at RPE 2–4/10. Use the low end on tired days.';
+const easySpin = '45–55% FTP for easy spins between outdoor efforts or during cooldown.';
+const easySwim = 'RPE 3–4/10. Keep breathing and stroke mechanics relaxed.';
+
+function withEasyRun(steps) {
+  return [...steps, ['Easy segments', easyRun + ' Warm-ups, cooldowns and recovery jogs can be slower.']];
+}
+
 function fridayRunSteps(prescription, pace) {
   if (prescription === '6 × 45 sec fast') {
     return [
@@ -43,38 +52,40 @@ function workoutDetails(plan, bike, fridayRun) {
   const longBike = plan['Long bike minutes'];
   const earlySwim = week <= 4 || week === 33;
   const swim = [
-    ['Swim warm-up', '200 yd relaxed.'],
+    ['Swim warm-up', '200 yd relaxed. ' + easySwim],
     ['Swim main set', earlySwim ? '6 × 100 yd easy with 15–25 sec rest. Stop the set if form deteriorates.' : '3 × 400 yd controlled with 30 sec rest. Shorten the repeats if needed to stay relaxed.'],
     ['Swim cooldown', '100 yd relaxed. Add easy lengths if time and form allow.']
   ];
   const friday = fridayRun
-    ? fridayRunSteps(fridayRun, plan['Friday pace guidance'])
+    ? withEasyRun(fridayRunSteps(fridayRun, plan['Friday pace guidance']))
     : [['Recovery', 'No scheduled run. Keep Friday easy.']];
   return [
     [['Recovery', 'Take the day off or do light mobility.']],
     bike['Full workout'].split(' | ').map(step => ['Zwift step', step]),
     [
       ['Warm-up', 'Start with 5–10 min easy.'],
-      ['Main run', plan['Wednesday lunch run'] + '. Run by conversational effort on the hills and ignore pace on climbs.'],
+      ['Main run', plan['Wednesday lunch run'] + '. ' + easyRun],
       ['Finish', 'Jog the last 5 min easy. If spin was hard, keep this run short and easy.'],
       ...swim
     ],
     [
       ['Start', '8–10 min easy spin.'],
       ['Main ride', week <= 4 ? 'Ride easy for the middle of the 30-minute session.' : week === 33 ? 'Short easy spin or rest.' : 'Ride at conversational effort. Keep the whole session within 45–75 min or rest if Wednesday was hard.'],
+      ['Easy bike targets', easyBike + ' ' + easySpin],
       ['Finish', '5 min easy spin, included in the ride time.']
     ],
     friday,
     [
+      ['Easy bike targets', easyBike + ' ' + easySpin],
       ['Warm-up', longBike ? 'First 15 min easy and gradually settle into the ride.' : 'Start gently.'],
       ['Main ride', plan['Saturday bike focus'] + '. Keep remaining bike time aerobic. For repeated aero blocks, ride easy for 5–10 min between them.'],
       ['Finish', longBike ? 'Last 5–10 min easy within the listed bike duration. Any prescribed brick is additional. Start the brick gently.' : 'Finish feeling fresh.'],
-      ...(week === 29 ? [['Brick run', '20 min total: 5 min easy, 10 min toward 7:20/mi if controlled, then 5 min easy.']] : []),
-      ...(week === 30 ? [['Brick run', '25–35 min total: 5 min easy, 15–25 min toward 7:20/mi if controlled, then 5 min easy.']] : []),
+      ...(week === 29 ? [['Brick run', '20 min total: 5 min easy, 10 min toward 7:20/mi if controlled, then 5 min easy. ' + easyRun]] : []),
+      ...(week === 30 ? [['Brick run', '25–35 min total: 5 min easy, 15–25 min toward 7:20/mi if controlled, then 5 min easy. ' + easyRun]] : []),
     ],
     longRun ? [
       ['Warm-up', 'First 10 min easy.'],
-      ['Main run', `Keep the middle of the ${longRun}-minute run conversational. Ease up on hills and shorten after a demanding Saturday brick.`],
+      ['Main run', `Keep the middle of the ${longRun}-minute run conversational. ${easyRun} Shorten after a demanding Saturday brick.`],
       ['Cooldown', 'Last 5 min easy, included in the listed time.']
     ] : [
       ['Race', 'Start the swim relaxed. Settle into your rehearsed aero effort and fueling on the bike, then start the run controlled before building effort.']
