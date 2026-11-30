@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workout_file>
+  <author>Oregon 703 Training</author>
+  <name>Oregon 703 W05 Tuesday</name>
+  <description>Warm-up 15:00 at 45% to 72% FTP | Preparation 3:00 at 85% FTP | Easy recovery 2:00 at 55% FTP | Preparation 5:00 at 98% FTP | Easy recovery 5:00 at 55% FTP | 20-minute self-paced test 20:00 (free ride, ERG off) | Cooldown 10:00 at 58% to 40% FTP</description>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="900" PowerLow="0.45" PowerHigh="0.72" />
+    <SteadyState Duration="180" Power="0.85" />
+    <SteadyState Duration="120" Power="0.55" />
+    <SteadyState Duration="300" Power="0.98" />
+    <SteadyState Duration="300" Power="0.55" />
+    <FreeRide Duration="1200" FlatRoad="1" />
+    <Cooldown Duration="600" PowerLow="0.58" PowerHigh="0.40" />
+  </workout>
+</workout_file>

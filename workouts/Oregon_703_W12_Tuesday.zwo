@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workout_file>
+  <author>Oregon 703 Training</author>
+  <name>Oregon 703 W12 Tuesday</name>
+  <description>Warm-up 8:00 at 45% to 63% FTP | Easy endurance 27:00 at 62% FTP | Cooldown 5:00 at 58% to 40% FTP</description>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="480" PowerLow="0.45" PowerHigh="0.63" />
+    <SteadyState Duration="1620" Power="0.62" />
+    <Cooldown Duration="300" PowerLow="0.58" PowerHigh="0.40" />
+  </workout>
+</workout_file>

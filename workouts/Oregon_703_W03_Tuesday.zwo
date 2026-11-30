@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workout_file>
+  <author>Oregon 703 Training</author>
+  <name>Oregon 703 W03 Tuesday</name>
+  <description>Warm-up 10:00 at 45% to 65% FTP | Fast cadence 1 0:30 at 68% FTP | Easy spin 2:00 at 58% FTP | Fast cadence 2 0:30 at 68% FTP | Easy spin 2:00 at 58% FTP | Fast cadence 3 0:30 at 68% FTP | Easy spin 2:00 at 58% FTP | Fast cadence 4 0:30 at 68% FTP | Easy spin 2:00 at 58% FTP | Easy endurance 20:00 at 63% FTP | Cooldown 5:00 at 58% to 40% FTP</description>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.45" PowerHigh="0.65" />
+    <SteadyState Duration="30" Power="0.68" Cadence="105" />
+    <SteadyState Duration="120" Power="0.58" />
+    <SteadyState Duration="30" Power="0.68" Cadence="105" />
+    <SteadyState Duration="120" Power="0.58" />
+    <SteadyState Duration="30" Power="0.68" Cadence="105" />
+    <SteadyState Duration="120" Power="0.58" />
+    <SteadyState Duration="30" Power="0.68" Cadence="105" />
+    <SteadyState Duration="120" Power="0.58" />
+    <SteadyState Duration="1200" Power="0.63" />
+    <Cooldown Duration="300" PowerLow="0.58" PowerHigh="0.40" />
+  </workout>
+</workout_file>
