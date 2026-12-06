@@ -18,6 +18,20 @@ function fridayRunSteps(prescription, pace) {
       ['Cooldown', '10 min easy. About 40 min total.']
     ];
   }
+  const vo2 = prescription.match(/^(\d+) × ([34]) min at VO₂ effort(?: if recovered)?$/);
+  if (vo2) {
+    const [, reps, duration] = vo2;
+    const count = Number(reps);
+    const minutes = Number(duration);
+    const recovery = minutes - 1;
+    const total = count * minutes + (count - 1) * recovery + 10;
+    return [
+      ['Warm-up', '12–15 min easy.'],
+      ['Work', `${count} × ${minutes} min at a hard, repeatable effort. ${pace}`],
+      ['Recovery', `${recovery} min easy jog between reps.`],
+      ['Cooldown', `10 min easy. About ${total + 12}–${total + 15} min total for the full set.`]
+    ];
+  }
   const threshold = prescription.match(/^(\d+) × (\d+) min at (threshold effort|goal race pace)$/);
   if (threshold) {
     const [, count, minutes, effort] = threshold;
